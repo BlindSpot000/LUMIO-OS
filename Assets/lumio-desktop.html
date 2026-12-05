@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lumio OS</title>
+<title>Fallen Angel OS</title>
 <link rel="icon" href="https://cdn.jsdelivr.net/gh/dhisjwhd-svg/lumio-assets@main/images/branding/kon-favicon.jpg">
 <style>
   :root {
@@ -11,7 +11,7 @@
     --text: #e8e8e8;
     --muted: #888;
     --widget: 88px;
-    --directory-accent: #d99ab4;
+    --directory-accent: #c99a3b;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
@@ -30,10 +30,10 @@
     position: fixed;
     inset: 0;
     background:
-      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(40,40,45,0.5) 0%, transparent 60%),
-      radial-gradient(ellipse 60% 40% at 80% 80%, rgba(25,25,30,0.4) 0%, transparent 50%),
-      radial-gradient(ellipse 50% 30% at 20% 70%, rgba(30,30,35,0.3) 0%, transparent 50%),
-      linear-gradient(180deg, #080808 0%, #050505 40%, #030303 100%);
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(105,12,18,0.42) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 80% 80%, rgba(126,84,20,0.18) 0%, transparent 50%),
+      radial-gradient(ellipse 50% 30% at 20% 70%, rgba(95,8,14,0.24) 0%, transparent 50%),
+      linear-gradient(180deg, #160507 0%, #070303 45%, #030202 100%);
     z-index: 0;
     transition: opacity 0.5s var(--ease);
   }
@@ -80,16 +80,16 @@
     font-size: 22px;
     font-weight: 850;
     letter-spacing: 0.12em;
-    color: #f7f7ff;
-    text-shadow: 0 0 22px rgba(147, 128, 255, 0.32);
+    color: #f4e7c2;
+    text-shadow: 0 0 22px rgba(212, 175, 55, 0.32);
   }
-  .brand::first-letter { color: #b6a2ff; }
+  .brand::first-letter { color: #d4af37; }
   .brand-dot {
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: #b6a2ff;
-    box-shadow: 0 0 16px rgba(182,162,255,0.85), 0 0 28px rgba(123,97,255,0.28);
+    background: #d4af37;
+    box-shadow: 0 0 16px rgba(212,175,55,0.85), 0 0 28px rgba(139,0,0,0.38);
   }
   .clock {
     font-size: 15px;
@@ -101,7 +101,7 @@
     border-radius: 12px;
     background: rgba(255,255,255,0.07);
     border: 1px solid rgba(255,255,255,0.12);
-    box-shadow: 0 4px 18px rgba(0,0,0,0.24), 0 0 18px rgba(145,130,255,0.08);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.24), 0 0 18px rgba(212,175,55,0.10);
     text-shadow: 0 0 12px rgba(255,255,255,0.18);
   }
 
@@ -178,8 +178,8 @@
   .app:nth-child(3) .app-label { color: #79c8ff; }
   .app[data-app="milkbox"] .app-label { color: #ffd75e; }
   .app[data-app="directory"] .app-label { color: var(--directory-accent); text-shadow: 0 0 10px rgba(217,154,180,.28); }
-  .app[data-app="moon"] .app-label { color: #f0b9d5; text-shadow: 0 0 12px rgba(240,185,213,.3); }
-  .app[data-app="moon"] .app-icon { border-color: rgba(240,185,213,.22); }
+  .app[data-app="moon"] .app-label { color: #d4af37; text-shadow: 0 0 12px rgba(212,175,55,.3); }
+  .app[data-app="moon"] .app-icon { border-color: rgba(212,175,55,.28); }
   .app:hover .app-label {
     transform: translateY(-1px);
     text-shadow: 0 2px 10px rgba(0,0,0,0.95), 0 0 16px currentColor;
@@ -344,8 +344,8 @@
     align-items: center;
     justify-content: center;
     background:
-      radial-gradient(ellipse 70% 50% at 50% 30%, rgba(40,40,45,0.45) 0%, transparent 55%),
-      linear-gradient(180deg, #0a0a0a 0%, #050505 100%);
+      radial-gradient(ellipse 70% 50% at 50% 30%, rgba(115,10,18,0.42) 0%, transparent 55%),
+      linear-gradient(180deg, #190608 0%, #070303 100%);
     transition: opacity 0.5s var(--ease), visibility 0.5s;
   }
   .login-screen::after {
@@ -392,8 +392,8 @@
     border-radius: 50%;
     overflow: hidden;
     border: 2px solid rgba(255,255,255,0.72);
-    box-shadow: 0 0 0 6px rgba(248,150,220,0.12), 0 12px 36px rgba(0,0,0,0.48);
-    background: #17101d;
+    box-shadow: 0 0 0 6px rgba(212,175,55,0.16), 0 12px 36px rgba(0,0,0,0.48);
+    background: #1d0808;
   }
   .login-avatar img {
     width: 100%;
@@ -461,7 +461,7 @@
   }
   .login-error {
     font-size: 12px;
-    color: #ff6b6b;
+    color: #d43b3b;
     min-height: 18px;
     opacity: 0;
     transition: opacity 0.2s;
@@ -579,10 +579,10 @@
     background:linear-gradient(110deg,rgba(240,185,213,.07),rgba(255,255,255,.02));
   }
   .start-menu .start-profile-button:hover { background:rgba(240,185,213,.12); }
-  .start-profile-avatar { width:23px; height:23px; flex:0 0 23px; border-radius:50%; overflow:hidden; border:1px solid rgba(240,185,213,.35); background:#17101d; }
+  .start-profile-avatar { width:23px; height:23px; flex:0 0 23px; border-radius:50%; overflow:hidden; border:1px solid rgba(240,185,213,.35); background:#1d0808; }
   .start-profile-avatar img { width:100%; height:100%; display:block; object-fit:cover; }
   .start-profile-copy { display:flex; flex-direction:column; gap:1px; min-width:0; flex:1; line-height:1.15; }
-  .start-menu .start-profile-copy strong { color:#f6d8e8; font-size:12px; font-weight:700; }
+  .start-menu .start-profile-copy strong { color:#e7c77d; font-size:12px; font-weight:700; }
   .start-menu .start-profile-copy span { color:rgba(255,255,255,.48); font-size:9px; }
   .start-profile-arrow { color:rgba(240,185,213,.8); font-size:13px; }
   .start-menu button svg {
@@ -926,7 +926,7 @@
     <div class="top-bar">
       <div class="brand">
         <span class="brand-dot"></span>
-        LUMIO
+        FALLEN ANGEL
       </div>
       <div class="clock" id="clock"></div>
     </div>
@@ -1036,17 +1036,17 @@
         </div>
         <div class="settings-page" data-settings-panel="startup">
           <h3 class="settings-page-heading">Startup &amp; Login</h3>
-          <p class="settings-page-subtitle">Choose what happens when LUMIO opens and you sign in.</p>
+          <p class="settings-page-subtitle">Choose what happens when Fallen Angel OS opens and you sign in.</p>
           <div class="settings-toggle-card">
             <div class="settings-toggle-copy">
               <div class="settings-toggle-title">Automatic password</div>
-              <div class="settings-toggle-description">Sign in automatically when LUMIO opens in this browser.</div>
+              <div class="settings-toggle-description">Sign in automatically when Fallen Angel OS opens in this browser.</div>
             </div>
             <input class="settings-checkbox" type="checkbox" id="settingAutoPassword" aria-label="Automatically sign in">
           </div>
           <div class="settings-action-card">
             <div class="settings-section-title" style="margin-bottom:0">Launch options</div>
-            <div class="settings-action-title">Open LUMIO in a blank tab</div>
+            <div class="settings-action-title">Open Fallen Angel OS in a blank tab</div>
             <div class="settings-action-description">Open a separate copy of the desktop inside an about:blank tab.</div>
             <button type="button" class="settings-action-button" id="launchBlankTab">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1356,7 +1356,7 @@
         targetFrame.removeAttribute('src');
         if (persistentFrames[key]) delete targetFrame.dataset.loaded;
         const safeKey = JSON.stringify(key);
-        targetFrame.srcdoc = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>App unavailable</title><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111116;color:#f5f2f5;font:15px system-ui,-apple-system,sans-serif;text-align:center;padding:24px}.panel{width:min(460px,100%);border:1px solid #39343e;background:#1b1920;padding:30px;border-radius:18px;box-shadow:0 18px 60px #0006}h2{margin:0 0 10px;font-size:22px}p{color:#b9b3c0;line-height:1.6;margin:0 0 22px}button{padding:11px 18px;border-radius:10px;border:1px solid #e0a4c0;background:#e0a4c0;color:#24151e;font-weight:750;cursor:pointer}button:focus-visible{outline:3px solid #fff;outline-offset:3px}</style></head><body><main class="panel"><h2>' + key.charAt(0).toUpperCase() + key.slice(1) + ' couldn\'t load</h2><p>Check your connection, then try loading this app again.</p><button type="button" id="retry">Retry</button></main><script>document.getElementById("retry").addEventListener("click",function(){parent.postMessage({type:"lumio-retry-app",app:" + safeKey + "}, "*");});<\/script></body></html>';
+        targetFrame.srcdoc = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>App unavailable</title><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111116;color:#f4e7c2;font:15px system-ui,-apple-system,sans-serif;text-align:center;padding:24px}.panel{width:min(460px,100%);border:1px solid #3a1010;background:#170707;padding:30px;border-radius:18px;box-shadow:0 18px 60px #0006}h2{margin:0 0 10px;font-size:22px}p{color:#c9b98b;line-height:1.6;margin:0 0 22px}button{padding:11px 18px;border-radius:10px;border:1px solid #c99a3b;background:#c99a3b;color:#240707;font-weight:750;cursor:pointer}button:focus-visible{outline:3px solid #fff;outline-offset:3px}</style></head><body><main class="panel"><h2>' + key.charAt(0).toUpperCase() + key.slice(1) + ' couldn\'t load</h2><p>Check your connection, then try loading this app again.</p><button type="button" id="retry">Retry</button></main><script>document.getElementById("retry").addEventListener("click",function(){parent.postMessage({type:"lumio-retry-app",app:" + safeKey + "}, "*");});<\/script></body></html>';
         console.error('LUMIO app failed to load:', key, error);
       });
   }
@@ -1564,12 +1564,12 @@ if (settingAutoPassword) {
       try {
         blankWindow = window.open('about:blank', '_blank');
         if (!blankWindow) {
-          alert('Lumio could not open a new tab. Allow pop-ups for this site, then try again.');
+          alert('Fallen Angel OS could not open a new tab. Allow pop-ups for this site, then try again.');
           return;
         }
 
         blankWindow.document.open();
-        blankWindow.document.write('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Starting LUMIO-OS…</title><style>html,body{margin:0;height:100%;background:#050505;color:#eee;font:14px -apple-system,BlinkMacSystemFont,sans-serif}body{display:grid;place-items:center}p{opacity:.7}</style></head><body><p>Starting LUMIO-OS…</p></body></html>');
+        blankWindow.document.write('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Starting Fallen Angel OS…</title><style>html,body{margin:0;height:100%;background:#050505;color:#eee;font:14px -apple-system,BlinkMacSystemFont,sans-serif}body{display:grid;place-items:center}p{opacity:.7}</style></head><body><p>Starting Fallen Angel OS…</p></body></html>');
         blankWindow.document.close();
 
         const desktopUrl = 'https://raw.githubusercontent.com/dhisjwhd-svg/LUMIO-OS/main/Assets/lumio-desktop.html';
@@ -1604,7 +1604,7 @@ if (settingAutoPassword) {
           });
       } catch (error) {
         if (blankWindow && !blankWindow.closed) blankWindow.close();
-        alert('Lumio could not launch in a blank tab. Please try again from the hosted Lumio page.');
+        alert('Fallen Angel could not launch in a blank tab. Please try again from the hosted Fallen Angel OS page.');
       }
     });
   }
