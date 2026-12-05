@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/dhisjwhd-svg/lumio-assets@main/images/branding/kon-favicon.jpg" alt="LUMIO-OS mark" width="88">
+  <img src="https://cdn.jsdelivr.net/gh/dhisjwhd-svg/lumio-assets@main/images/branding/kon-favicon.jpg" alt="Fallen Angel OS mark" width="88">
 </p>
 
-<h1 align="center">LUMIO-OS</h1>
+<h1 align="center">Fallen Angel OS</h1>
 
 <p align="center">
   A browser-based desktop for entertainment, games, music, and everyday shortcuts.
   <br>
-  <a href="https://dhisjwhd-svg.github.io/LUMIO-OS/"><strong>Launch LUMIO-OS</strong></a>
+  <a href="https://BlindSpot000.github.io/LUMIO-OS/"><strong>Launch Fallen Angel OS</strong></a>
   ·
-  <a href="https://github.com/dhisjwhd-svg/LUMIO-OS/tree/main">Browse the source</a>
+  <a href="https://github.com/BlindSpot000/LUMIO-OS/tree/main">Browse the source</a>
   ·
   <a href="https://github.com/dhisjwhd-svg/lumio-assets">Browse app assets</a>
 </p>
@@ -22,14 +22,14 @@
 
 ---
 
-## What is LUMIO-OS?
+## What is Fallen Angel OS?
 
-LUMIO-OS is a desktop-style environment built with HTML, CSS, and JavaScript. It runs inside a web browser rather than replacing the computer's actual operating system. From one desktop, you can open the included entertainment apps, reach web-based services, use the start menu, and customize parts of the interface.
+Fallen Angel OS is a desktop-style environment built with HTML, CSS, and JavaScript. It runs inside a web browser rather than replacing the computer's actual operating system. From one desktop, you can open the included entertainment apps, reach web-based services, use the start menu, and customize parts of the interface.
 
 ## The desktop
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/dhisjwhd-svg/lumio-assets@main/images/branding/kon-favicon.jpg" alt="LUMIO-OS project mark" width="100">
+  <img src="https://cdn.jsdelivr.net/gh/dhisjwhd-svg/lumio-assets@main/images/branding/kon-favicon.jpg" alt="Fallen Angel OS project mark" width="100">
 </p>
 
 The current interface includes:
@@ -159,7 +159,7 @@ Directory entries are user/content supplied; verify destinations before opening 
   <img src="https://cdn.jsdelivr.net/gh/dhisjwhd-svg/lumio-assets@main/images/apps/milkbox-icon.png" alt="MilkBox app artwork" width="120">
 </p>
 
-MilkBox opens the external MilkBox website inside the app layer. Its content and available controls are provided by that third-party service rather than by the local LUMIO-OS code. Access can change if the service is unavailable or blocks embedding.
+MilkBox opens the external MilkBox website inside the app layer. Its content and available controls are provided by that third-party service rather than by the local Fallen Angel OS code. Access can change if the service is unavailable or blocks embedding.
 
 ## Start menu and profile shortcut
 
@@ -183,15 +183,15 @@ Specific behavior may vary by build; the README describes controls present in th
 
 ## Get started
 
-1. Open [main.html](https://dhisjwhd-svg.github.io/LUMIO-OS/) to launch the current entry page.
-2. The main desktop implementation is [Assets/lumio-desktop.html](https://github.com/dhisjwhd-svg/LUMIO-OS/blob/main/Assets/lumio-desktop.html).
+1. Open [main.html](https://BlindSpot000.github.io/LUMIO-OS/) to launch the current entry page.
+2. The main desktop implementation is [Assets/lumio-desktop.html](https://github.com/BlindSpot000/LUMIO-OS/blob/main/Assets/lumio-desktop.html).
 3. To work locally, clone or download this repository and open the entry page in a modern browser.
 4. If local-file restrictions affect app loading, serve the files through a local web server and keep an internet connection available for externally hosted apps and assets.
 
 ## Project structure
 
 ```text
-LUMIO-OS/
+Fallen Angel OS/
 ├── Assets/
 │   └── lumio-desktop.html   # Desktop, login, settings, launcher, and app layer
 ├── main.html                # Main entry / launcher page
@@ -212,7 +212,7 @@ Shared apps, app artwork, and supporting pages are maintained in [lumio-assets](
 
 ## Compatibility and limitations
 
-- LUMIO-OS is a browser-based project, not a separate operating system or native desktop application.
+- Fallen Angel OS is a browser-based project, not a separate operating system or native desktop application.
 - Internet access is needed for remotely hosted app pages and assets.
 - Embedded sites may block iframes or restrict playback.
 - Browser security rules, third-party changes, file paths, and mobile-browser behavior can affect individual apps.
@@ -221,11 +221,11 @@ Shared apps, app artwork, and supporting pages are maintained in [lumio-assets](
 
 ## Project links
 
-- [Launch LUMIO-OS](https://dhisjwhd-svg.github.io/LUMIO-OS/)
-- [Desktop implementation](https://github.com/dhisjwhd-svg/LUMIO-OS/blob/main/Assets/lumio-desktop.html)
+- [Launch Fallen Angel OS](https://BlindSpot000.github.io/LUMIO-OS/)
+- [Desktop implementation](https://github.com/BlindSpot000/LUMIO-OS/blob/main/Assets/lumio-desktop.html)
 - [Shared apps and assets](https://github.com/dhisjwhd-svg/lumio-assets)
 - [TikTok · @moon.d.flower](https://www.tiktok.com/@moon.d.flower)
 
 ---
 
-<p align="center"><sub>LUMIO-OS · A desktop-inspired experience for the web.</sub></p>
+<p align="center"><sub>Fallen Angel OS · A dark, crimson-and-gold desktop experience for the web.</sub></p>
