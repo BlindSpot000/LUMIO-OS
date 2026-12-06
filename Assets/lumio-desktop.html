@@ -1572,7 +1572,7 @@ if (settingAutoPassword) {
         blankWindow.document.write('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Starting Fallen Angel OS…</title><style>html,body{margin:0;height:100%;background:#050505;color:#eee;font:14px -apple-system,BlinkMacSystemFont,sans-serif}body{display:grid;place-items:center}p{opacity:.7}</style></head><body><p>Starting Fallen Angel OS…</p></body></html>');
         blankWindow.document.close();
 
-        const desktopUrl = 'https://raw.githubusercontent.com/dhisjwhd-svg/LUMIO-OS/main/Assets/lumio-desktop.html';
+        const desktopUrl = 'https://raw.githubusercontent.com/BlindSpot000/LUMIO-OS/rebrand/fallen-angel-os/Assets/lumio-desktop.html';
         fetch(desktopUrl + '?v=' + Date.now(), { cache: 'no-store' })
           .then(function (response) {
             if (!response.ok) throw new Error('Desktop file unavailable (' + response.status + ')');
